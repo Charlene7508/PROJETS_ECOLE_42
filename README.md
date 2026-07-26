@@ -18,7 +18,8 @@ Recodage de `printf` avec gestion des arguments variables (`%d`, `%s`, `%x`...).
 ### [`42---PUSH_SWAP`](./42---PUSH_SWAP)
 Trier une pile de nombres avec le minimum d'opérations possible, en utilisant seulement deux piles et 11 opérations autorisées. Premier vrai projet algorithmique du cursus, avec plusieurs stratégies allant du O(n²) au O(n log n).
 
-<!-- Prochain ajout : dupliquer un bloc "### [nom-du-projet](./nom-du-projet)" ci-dessus et rédiger une explication courte (2-4 lignes : objectif du projet + notions clés travaillées) -->
+### [`42---A_MAZE_ING`](./42---A_MAZE_ING)
+Générateur de labyrinthes en Python, en binôme avec Elio B.. Génération par backtracking récursif (DFS randomisé) produisant un labyrinthe parfait, avec insertion d'un motif "42" toujours muré. Sortie encodée en hexadécimal (bit par mur) et affichage terminal en couleurs avec menu interactif (régénérer, afficher/masquer le chemin, changer de palette). Répartition du binôme : Elio sur le moteur de génération (`MazeGenerator`, validation de config, solver de chemin), moi sur les sorties et l'UX (encodage hex, affichage terminal, menu, point d'entrée).
 
 ---
 
