@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mazegen"
+version = "1.0.0"
+description = "Builds a MazeGenerator .whl package."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "elio Beullac", email = "elio.beullac@learner.42.tech"},
+    {name = "charlene Lepain", email = "charlene.lepain@learner.42.tech"}]
+dependencies = [
+    "pydantic >=2.13",
+    "pydantic-settings >=2.14",
+    "pydantic_core >=2.46",
+    "typing-inspection >=0.4",
+    "typing_extensions >=4.15",
+    "dotenv >=0.9.9",
+    "annotated-types >=0.7.0"
+]
+
+[tool.setuptools]
+packages = ["mazegen"]
+
+[tool.mypy]
+plugins = ["pydantic.mypy"]
